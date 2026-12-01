@@ -1,5 +1,12 @@
 # health (health.bix.computer)
 
+> **Deprecated 2026-12-01.** Matt stopped using the Oura ring: it worked, but
+> the data was never useful. The service is torn down (compose services,
+> nginx, `services.toml` entry and homepage link removed; host units and
+> Cloudflare routes retired). The code stays here for reference and the data
+> stays in `~/health/` (`data/oura.db`, `eval/`). Don't build on it or redeploy
+> it unless Matt revives the project.
+
 Self-hosted health data. Today that is an Oura ring, read straight off the ring
 over Bluetooth with no Oura app or cloud. Since 2026-10-13 an **Android phone
 owns the ring**: our app (`android/`) bonds to it, syncs it a few times a day,
